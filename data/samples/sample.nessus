@@ -1,0 +1,25 @@
+<?xml version="1.0" ?>
+<NessusClientData_v2>
+<Report name="Sample">
+  <ReportHost name="web01.example">
+    <HostProperties>
+      <tag name="host-ip">203.0.113.5</tag>
+      <tag name="operating-system">Ubuntu</tag>
+    </HostProperties>
+    <ReportItem port="443" svc_name="https" protocol="tcp" severity="3" pluginID="12345" pluginName="SSL Medium Strength Cipher Suites Supported">
+      <risk_factor>High</risk_factor>
+      <description>Medium strength ciphers are supported.</description>
+      <solution>Disable medium strength ciphers; prefer TLS1.2/1.3 strong ciphers.</solution>
+      <see_also>https://owasp.org/www-project-cheat-sheets/</see_also>
+      <cve>CVE-0000-0000</cve>
+      <plugin_output>Cipher: ECDHE-RSA-AES128-SHA</plugin_output>
+    </ReportItem>
+    <ReportItem port="443" svc_name="https" protocol="tcp" severity="2" pluginID="15000" pluginName="Strict-Transport-Security (HSTS) Not Enabled">
+      <risk_factor>Medium</risk_factor>
+      <description>The HSTS header is not present.</description>
+      <solution>Add HSTS response header.</solution>
+      <plugin_output>Header missing: Strict-Transport-Security</plugin_output>
+    </ReportItem>
+  </ReportHost>
+</Report>
+</NessusClientData_v2>

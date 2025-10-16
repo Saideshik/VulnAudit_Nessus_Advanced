@@ -1,0 +1,5 @@
+{
+  "title": "External Web & Edge Vulnerability Assessment",
+  "scope": "web01.example:443; api.example:443; edge gateway",
+  "summary": "Assessment emphasized SSL/TLS hardening and security header hygiene. Findings prioritized by exploitability and business impact."
+}

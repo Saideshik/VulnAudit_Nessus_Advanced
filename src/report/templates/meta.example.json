@@ -1,0 +1,5 @@
+{
+  "title": "Quarterly Vulnerability Assessment",
+  "scope": "Public web app + edge network",
+  "summary": "This engagement focused on SSL/TLS hygiene, security headers, and patch currency across public-facing assets."
+}

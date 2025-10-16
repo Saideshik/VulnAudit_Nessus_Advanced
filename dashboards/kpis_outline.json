@@ -1,0 +1,20 @@
+{
+  "title": "Vuln KPIs",
+  "panels": [
+    {
+      "type": "bar",
+      "title": "Findings by Severity",
+      "query": "from findings.csv group by severity count()"
+    },
+    {
+      "type": "table",
+      "title": "SLA Breaches",
+      "query": "join findings with remediation dates where overdue"
+    },
+    {
+      "type": "line",
+      "title": "Fix Rate Over Time",
+      "query": "cumulative fixes per week"
+    }
+  ]
+}
